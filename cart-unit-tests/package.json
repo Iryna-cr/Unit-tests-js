@@ -1,0 +1,13 @@
+{
+  "name": "cart-unit-tests",
+  "version": "1.0.0",
+  "description": "Unit tests for Cart and CartItem",
+  "main": "cart.js",
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --experimental-test-coverage --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
